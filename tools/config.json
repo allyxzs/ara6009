@@ -1,0 +1,33 @@
+{
+ "n": 6009,
+ "name": "Urban Transport Guide",
+ "function": "Guide to transfers and transport tickets",
+ "palette": "#e9ff70",
+ "layout": "rail",
+ "port": 60090,
+ "defaults": [
+  54.0,
+  13.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  40.5,
+  5.79,
+  20.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (trips and lines)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"22\" width=\"72\" height=\"52\" rx=\"12\" fill=\"none\" stroke=\"#e9ff70\" stroke-width=\"6\"/><path d=\"M24 50 h72 M40 92 l10-18 M80 92 L70 74\" stroke=\"#e9ff70\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"62\" r=\"4\" fill=\"#e9ff70\"/><circle cx=\"78\" cy=\"62\" r=\"4\" fill=\"#e9ff70\"/></svg>"
+}
